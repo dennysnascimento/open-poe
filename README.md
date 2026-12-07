@@ -19,7 +19,7 @@ O jogo precisa estar em modo janela ou janela sem borda.
 | Ctrl+C sobre uma moeda | cotação e valor da pilha (poe.ninja) |
 | F5 | o item sob o mouse (ou o último Ctrl+C) é melhor ou pior para a sua build? (Path of Building 2) O aviso vem em cinco cores: vermelho, laranja, cinza, azul e verde, diz com qual item comparou e, para anéis e joias, mostra as outras opções. Sem Path of Building, marque na janela principal os tipos da sua habilidade (os mesmos que aparecem na gema, e quantos quiser): o F5 diz se o item aumenta o seu dano (não quanto) |
 | F6 | ir comprar: com o mouse num item, busca esse item e abre no site de trade; sem item sob o mouse, abre a última busca de preço |
-| Shift+F5 | "estou usando este": aperte sobre o item equipado e o F5 (e a busca de upgrade) passam a comparar com ele, sem precisar importar de novo no Path of Building. Vale até você salvar a build no PoB; apertar de novo no mesmo item desfaz (nos anéis, antes passa para o outro lado) |
+| Shift+F5 | "estou usando este": aperte sobre o item equipado e o F5 (e a busca de upgrade) passam a comparar com ele, sem precisar importar de novo no Path of Building. É uma troca rápida, para testar sem abrir o PoB: vale até a build dos seus itens ser salva de novo. Apertar de novo no mesmo item desfaz (nos anéis, antes passa para o outro lado) |
 | F7 | painel de preço do item sob o mouse: modos (inclusive busca de upgrade), filtros e anúncios. Com o jogo na frente, o F5 e o F7 apertam Ctrl+C nele uma vez para ler o item exato (a sua área de transferência é devolvida). Se um item não for lido, o motivo fica em `%APPDATA%\Open PoE\leitura.log`, só no seu computador, sem o texto copiado ou lido da tela; o arquivo recomeça a cada abertura do app. Mostra a taxa em gold de cada anúncio, em vermelho quando passa do seu gold. Cada anúncio tem "Comprar no site", que abre a busca no seu navegador, onde está o botão de viajar para o esconderijo |
 | F8 | preço rápido, na barra, do item (ou da pilha de moedas) com a descrição aberta |
 | janela principal › Preço no mouse | liga/desliga o preço ao deixar o mouse parado sobre um item |
@@ -34,6 +34,10 @@ O jogo precisa estar em modo janela ou janela sem borda.
 | janela principal › Filtro de itens | filtro para PoE 1 e 2 a partir do NeverSink (atualizado sozinho) ou do que você segue: perfis prontos, vários filtros na lista do jogo com o nome que você quiser, os 7 níveis do NeverSink, cores, tamanho, feixe, ícone no mapa e som (do jogo ou o seu `.mp3`/`.wav`), com cor própria por item |
 | F4 | menu rápido das buscas favoritas: 1–9 ou clique já cola no campo de busca do jogo |
 | Ctrl+Alt+End | fechar |
+
+**Seus itens na build que você segue:** na janela principal, "Build que sigo" é a referência (árvore e habilidades) e "Meus itens vêm de" é a build do PoB onde está o seu personagem importado. O F5 e a busca de upgrade usam as duas juntas. Trocou de equipamento: importe o personagem no PoB e salve.
+
+**O melhor para mim:** no F7, modo "Melhorar o meu", o botão "Achar o melhor para mim" calcula quanto cada atributo vale para a build e abre no seu navegador a busca já ordenada por essa nota, até o preço que você puser (a ideia é a da busca por soma do Path of Building; o site só a aceita de quem está logado).
 
 **Upgrade pela sua build:** com o [Path of Building 2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) instalado, aperte F7 num item do tipo que quer melhorar (não precisa ser o que você usa), escolha "Melhorar o meu" e os anúncios saem ordenados pelo ganho de dano e vida efetiva sobre o que a build tem nesse lugar. A ideia de procurar primeiro os atributos que mais ajudam a build vem do [Guia do Exilado](https://github.com/zahduk/guia-do-exilado) (MIT).
 
