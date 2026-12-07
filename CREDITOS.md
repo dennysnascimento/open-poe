@@ -2,7 +2,7 @@
 
 ## Guia do Exilado (simulador de craft, regex e filtro de itens)
 
-`craft-engine.js`, a pasta `craft-data/`, `regex-engine.js`, `regex-data.js` e os arquivos `filter-parser.js`, `filter-intents.js`, `filter-view.js` e `filter-paths.js` vêm de https://github.com/zahduk/guia-do-exilado.
+`craft-engine.js`, a pasta `src/craft/data/`, `regex-engine.js`, `regex-data.js` e os arquivos `filter-parser.js`, `filter-intents.js`, `filter-view.js` e `filter-paths.js` vêm de https://github.com/zahduk/guia-do-exilado.
 
 ```
 MIT License
@@ -50,7 +50,7 @@ Ela pertence à Grinding Gear Games e não é distribuída com o Open PoE.
 
 ## PoE2DB
 
-Os modificadores, níveis e pesos em `craft-data/` e os textos em `regex-data.js` foram coletados pelo Guia do Exilado em https://poe2db.tw.
+Os modificadores, níveis e pesos em `src/craft/data/` e os textos em `regex-data.js` foram coletados pelo Guia do Exilado em https://poe2db.tw.
 Os nomes em português das bases de arcos, anéis, amuletos e cintos e dos tipos de habilidade também vêm do PoE2DB.
 São dados do jogo, que pertencem à Grinding Gear Games.
 
@@ -89,7 +89,7 @@ SOFTWARE.
 
 ## Path of Building (dados do simulador de craft do PoE 1)
 
-`craft-data/poe1.json` reúne bases, modificadores, pesos, essências, bancada e influências de https://github.com/PathOfBuildingCommunity/PathOfBuilding. A lista de fósseis vem de https://repoe-fork.github.io (RePoE; o conteúdo é da Grinding Gear Games).
+`src/craft/data/poe1.json` reúne bases, modificadores, pesos, essências, bancada e influências de https://github.com/PathOfBuildingCommunity/PathOfBuilding. A lista de fósseis vem de https://repoe-fork.github.io (RePoE; o conteúdo é da Grinding Gear Games).
 São dados do jogo, que pertencem à Grinding Gear Games.
 
 ```
