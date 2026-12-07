@@ -18,7 +18,8 @@ O jogo precisa estar em modo janela ou janela sem borda.
 | Ctrl+C sobre um item | preço (trade oficial, jogo em inglês ou português) |
 | Ctrl+C sobre uma moeda | cotação e valor da pilha (poe.ninja) |
 | F5 | o item sob o mouse (ou o último Ctrl+C) é melhor ou pior para a sua build? (Path of Building 2) O aviso vem em cinco cores: vermelho, laranja, cinza, azul e verde, diz com qual item comparou e, para anéis e joias, mostra as outras opções. Sem Path of Building, marque na janela principal os tipos da sua habilidade (os mesmos que aparecem na gema, e quantos quiser): o F5 diz se o item aumenta o seu dano (não quanto) |
-| F6 | abre no site de trade a busca do último preço |
+| F6 | ir comprar: com o mouse num item, busca esse item e abre no site de trade; sem item sob o mouse, abre a última busca de preço |
+| Shift+F5 | "estou usando este": aperte sobre o item equipado e o F5 (e a busca de upgrade) passam a comparar com ele, sem precisar importar de novo no Path of Building. Vale até você salvar a build no PoB; apertar de novo no mesmo item desfaz (nos anéis, antes passa para o outro lado) |
 | F7 | painel de preço do item sob o mouse: modos (inclusive busca de upgrade), filtros e anúncios. Com o jogo na frente, o F5 e o F7 apertam Ctrl+C nele uma vez para ler o item exato (a sua área de transferência é devolvida). Se um item não for lido, o motivo fica em `%APPDATA%\Open PoE\leitura.log`, só no seu computador, sem o texto copiado ou lido da tela; o arquivo recomeça a cada abertura do app. Mostra a taxa em gold de cada anúncio, em vermelho quando passa do seu gold. Cada anúncio tem "Comprar no site", que abre a busca no seu navegador, onde está o botão de viajar para o esconderijo |
 | F8 | preço rápido, na barra, do item (ou da pilha de moedas) com a descrição aberta |
 | janela principal › Preço no mouse | liga/desliga o preço ao deixar o mouse parado sobre um item |
