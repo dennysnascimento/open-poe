@@ -36,7 +36,8 @@ O jogo precisa estar em modo janela ou janela sem borda.
 | janela principal › Conta do PoE | opcional, começa desligada. Abre a página oficial de login (confira o endereço no título da janela); o app não vê a senha e guarda só a sessão do site, neste computador. Com ela, os anúncios do F7 ganham "Ir ao esconderijo" e "Achar o melhor para mim" mostra o resultado dentro do app. Desligar apaga a sessão. A GGG não apoia oficialmente apps de terceiros usando a sua sessão: use sabendo disso |
 | F11 › Simular | no simulador de craft (PoE 1 e 2): escolha os atributos que quer e o material, e ele diz em quantos usos costuma sair e quanto separar para ter 90% de chance |
 | F5 | com o jogo na frente, vai para o esconderijo (manda `/hideout` no chat; a sua área de transferência é devolvida) |
-| janela principal › Botão do esconderijo | botão flutuante sobre o jogo: um clique manda `/hideout` no chat. Arraste pela borda para onde quiser |
+| F9 | com o jogo na frente, sai para a seleção de personagens (manda `/exit` no chat) |
+| janela principal › Botão do esconderijo | botão flutuante sobre o jogo, ligado por padrão e visível só com o jogo na frente: um clique manda `/hideout` no chat. Arraste pela borda para onde quiser |
 | Ctrl+Alt+End | fechar |
 
 **Seus itens na build que você segue:** na janela principal, "Build que sigo" é a referência (árvore e habilidades) e "Meus itens vêm de" é a build do PoB onde está o seu personagem importado. O F3 e a busca de upgrade usam as duas juntas. Trocou de equipamento: importe o personagem no PoB e salve.
