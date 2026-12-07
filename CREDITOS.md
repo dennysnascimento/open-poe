@@ -48,6 +48,19 @@ por meio do Guia do Exilado. A aba de pedras-guia foi medida neste projeto.
 A arte de fundo por classe e ascendência é lida da instalação do Path of Building do próprio jogador, em tempo de execução.
 Ela pertence à Grinding Gear Games e não é distribuída com o Open PoE.
 
+## Guia do Exilado e Exile-UI (desenhos das áreas)
+
+Os desenhos em `src/campaign/layouts/` e o `zone-layouts.json` vêm do Guia do Exilado (MIT), que os traçou a partir dos mapas do Exile-UI (MIT, Copyright (c) 2022 Lailloken), nos mesmos termos do texto acima.
+
+`scripts/craft-dados.js` lê as páginas do PoE2DB com o mesmo método do Guia do Exilado (MIT) para os demais tipos de item.
+
+## Figuras dos itens
+
+`src/shared/item-art.json` traz só o nome de cada item e o caminho da figura, tirados do RePoE (https://repoe-fork.github.io).
+As figuras pertencem à Grinding Gear Games, não vão dentro do Open PoE e são baixadas pelo seu computador quando aparecem na tela.
+
+No PoE 1 a arte da ascensão vem da folha de figuras do pacote oficial da árvore de passivas (https://github.com/grindinggear/skilltree-export), baixada pelo seu computador.
+
 ## PoE2DB
 
 Os modificadores, níveis e pesos em `src/craft/data/` e os textos em `regex-data.js` foram coletados pelo Guia do Exilado em https://poe2db.tw.

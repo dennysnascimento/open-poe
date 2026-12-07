@@ -24,7 +24,7 @@ O jogo precisa estar em modo janela ou janela sem borda.
 | F8 | preço rápido, na barra, do item (ou da pilha de moedas) com a descrição aberta |
 | janela principal › Preço no mouse | liga/desliga o preço ao deixar o mouse parado sobre um item |
 | × na barra | fecha o aviso, ou esconde a barra (sair: ícone ao lado do relógio). A barra fica embaixo, no centro; arraste para mudar |
-| F10 | economia: cotações por categoria, com gráfico dos últimos 7 dias e variação em verde/vermelho |
+| F10 | economia: cotações por categoria, com gráfico dos últimos 7 dias e variação em verde/vermelho (também é o que a janela principal mostra) |
 | F11 | simulador de craft (orbes, essências, presságios, ossos) com as chances de cada modificador; Ctrl+C num item no jogo o traz para o simulador (ou Ctrl+V), para continuar o craft nele; "Somente o que possuo" usa o que o "Meu baú" contou no baú; o [Craft of Exile](https://beta.craftofexile.com/?game=poe2) abre pela janela principal |
 | Ctrl+Alt+PageDown | próximo passo |
 | Ctrl+Alt+PageUp | passo anterior |
@@ -33,9 +33,9 @@ O jogo precisa estar em modo janela ou janela sem borda.
 | janela principal › Meu baú | valor do baú: é só trocar de aba que as especiais (moedas, runas, essências…) são reconhecidas sozinhas, com o preço de 1 e o da pilha em cada casa, e o total em Divine da aba e de todas (quantidades lidas da tela; com o mouse sobre o baú os valores somem para não cobrir a descrição); o jogo continua recebendo mouse e teclado. Na aba de pedras-guia, mostra o valor de entrada de cada nível que você tem, pelos anúncios do trade (consulta um nível por vez e guarda por uma hora). O painel fica no centro, embaixo |
 | janela principal › Filtro de itens | filtro para PoE 1 e 2 a partir do NeverSink (atualizado sozinho) ou do que você segue: perfis prontos, vários filtros na lista do jogo com o nome que você quiser, os 7 níveis do NeverSink, cores, tamanho, feixe, ícone no mapa e som (do jogo ou o seu `.mp3`/`.wav`), com cor própria por item |
 | F4 | menu rápido das buscas favoritas: 1–9 ou clique já cola no campo de busca do jogo |
-| janela principal › Conta do PoE | opcional, começa desligada. Abre a página oficial de login (confira o endereço no título da janela); o app não vê a senha e guarda só a sessão do site, neste computador. Com ela, os anúncios do F7 ganham "Ir ao esconderijo" e "Achar o melhor para mim" mostra o resultado dentro do app. Desligar apaga a sessão. A GGG não apoia oficialmente apps de terceiros usando a sua sessão: use sabendo disso |
 | F11 › Simular | no simulador de craft (PoE 1 e 2): escolha os atributos que quer e o material, e ele diz em quantos usos costuma sair e quanto separar para ter 90% de chance |
 | F5 | com o jogo na frente, vai para o esconderijo (manda `/hideout` no chat; a sua área de transferência é devolvida) |
+| barra da campanha | no PoE 2, mostra a recompensa da área com a figura do item e os desenhos dos caminhos possíveis (clique no parecido para ampliar) |
 | F9 | com o jogo na frente, sai para a seleção de personagens (manda `/exit` no chat) |
 | janela principal › Botão do esconderijo | botão flutuante sobre o jogo, ligado por padrão e visível só com o jogo na frente: um clique manda `/hideout` no chat. Arraste pela borda para onde quiser |
 | Ctrl+Alt+End | fechar |
