@@ -35,6 +35,8 @@ Pegue o instalador na [versão mais recente](https://github.com/dennysnascimento
 
 O jogo precisa estar em modo janela ou janela sem borda.
 
+Os atalhos de F3 a F9 só valem com o jogo (ou o próprio app) na frente: em outros programas as teclas funcionam normalmente. Ctrl+Alt+Home (abrir o app) e Ctrl+Alt+End (fechar) valem sempre.
+
 | Atalho | Ação |
 |---|---|
 | Ctrl+Alt+Home ou ícone na bandeja | janela principal, com um botão para cada função |
