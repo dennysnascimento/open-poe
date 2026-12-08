@@ -81,7 +81,7 @@ Os modificadores, níveis e pesos em `src/craft/data/` e os textos em `regex-dat
 Os nomes em português das bases de arcos, anéis, amuletos e cintos e dos tipos de habilidade também vêm do PoE2DB.
 São dados do jogo, que pertencem à Grinding Gear Games.
 
-`src/shared/names-pt.json` (passivas, gemas, classes e bases em português) é gerado por `scripts/nomes-pt.js` a partir do PoE2DB, do PoEDB (https://poedb.tw) e do RePoE.
+`src/shared/names-pt.json` (passivas, gemas, classes, bases e os itens cotados que o site de trocas não lista, em português) é gerado por `scripts/nomes-pt.js` a partir do PoE2DB, do PoEDB (https://poedb.tw) e do RePoE.
 Os textos em português das bases e modificadores do PoE 1 e os nomes das áreas da campanha vêm do RePoE (https://repoe-fork.github.io/Portuguese). O que não tinha texto oficial foi traduzido neste projeto.
 
 ## NeverSink (filtros de itens)
