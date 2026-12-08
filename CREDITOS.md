@@ -61,11 +61,19 @@ As figuras pertencem à Grinding Gear Games, não vão dentro do Open PoE e são
 
 No PoE 1 a arte da ascensão vem da folha de figuras do pacote oficial da árvore de passivas (https://github.com/grindinggear/skilltree-export), baixada pelo seu computador.
 
+## Exile-UI (desenhos dos mapas do PoE 1)
+
+Os desenhos das áreas do PoE 1 são do Exile-UI (https://github.com/Lailloken/Exile-UI), licença MIT, Copyright (c) 2022 Lailloken.
+Não vão dentro do Open PoE: o seu computador os baixa de lá quando aparecem. `src/campaign/layouts-poe1.json` traz só a lista.
+
 ## PoE2DB
 
 Os modificadores, níveis e pesos em `src/craft/data/` e os textos em `regex-data.js` foram coletados pelo Guia do Exilado em https://poe2db.tw.
 Os nomes em português das bases de arcos, anéis, amuletos e cintos e dos tipos de habilidade também vêm do PoE2DB.
 São dados do jogo, que pertencem à Grinding Gear Games.
+
+`src/shared/names-pt.json` (passivas, gemas, classes e bases em português) é gerado por `scripts/nomes-pt.js` a partir do PoE2DB, do PoEDB (https://poedb.tw) e do RePoE.
+Os textos em português das bases e modificadores do PoE 1 e os nomes das áreas da campanha vêm do RePoE (https://repoe-fork.github.io/Portuguese). O que não tinha texto oficial foi traduzido neste projeto.
 
 ## NeverSink (filtros de itens)
 
