@@ -23,7 +23,7 @@ Overlay gratuito para Path of Exile 1 e 2, em português e inglês, feito para q
 
 **Dois idiomas:** o app inteiro fica em português ou em inglês, e nas buscas por nome você digita em qualquer um dos dois, com ou sem acento. Dá para copiar o nome de um guia em inglês e ver o item em português.
 
-**Configurações:** a engrenagem no canto da janela principal reúne jogo, liga, idioma, o que aparece por cima do jogo e a atualização.
+**Configurações:** a engrenagem no canto da janela principal reúne jogo, liga, idioma, o que aparece por cima do jogo. A atualização fica no menu lateral: o app procura de hora em hora e o botão pisca quando há versão nova.
 
 **Path of Exile 1:** os mesmos atalhos, com as regras do jogo: preço de itens (links, gemas, tier de mapa, influências e resistências somadas), cotações em Divine e Chaos, guia dos 10 atos, buscas por cores e links, comparação com o Path of Building, valor do baú e simulador de craft (orbes, essências, fósseis, bancada e influências; Ctrl+C traz o item do jogo). O app reconhece qual jogo está na frente; dá para trocar nas Configurações.
 
@@ -40,7 +40,7 @@ O jogo precisa estar em modo janela ou janela sem borda.
 | Ctrl+Alt+Home ou ícone na bandeja | janela principal, com um botão para cada função |
 | Ctrl+C sobre um item | preço (trade oficial, jogo em inglês ou português) |
 | Ctrl+C sobre uma moeda | cotação e valor da pilha (poe.ninja) |
-| janela principal › Meu personagem | as gemas e os equipamentos com figura; vida, resistências, dano e o maior golpe que você aguenta; o que melhorar primeiro (com busca no site oficial); gemas e suportes da build; a árvore de passivas como no jogo (arraste, aproxime, pare o mouse para ler, procure em português ou inglês) com os próximos pontos em ordem; e "Seguir esta build" colando um link (pobb.in, maxroll, poe.ninja, poe2db, pastebin) ou o código do PoB |
+| janela principal › Meu personagem | as gemas e os equipamentos com figura; vida, resistências, dano e o maior golpe que você aguenta; o que melhorar primeiro (clique no item para ver os atributos como no jogo, marcar o que importa, ajustar mínimo e máximo e abrir a busca no site oficial); gemas e suportes da build; a árvore de passivas como no jogo (arraste, aproxime, pare o mouse para ler, procure em português ou inglês) com os próximos pontos em ordem; e "Seguir esta build" colando um link (pobb.in, maxroll, poe.ninja, poe2db, pastebin) ou o código do PoB |
 | F3 | o item sob o mouse (ou o último Ctrl+C) é melhor ou pior para a sua build? (Path of Building 2) O aviso vem em cinco cores: vermelho, laranja, cinza, azul e verde, diz com qual item comparou e, para anéis e joias, mostra as outras opções. Sem Path of Building, marque na janela principal os tipos da sua habilidade (os mesmos que aparecem na gema, e quantos quiser): o F3 diz se o item aumenta o seu dano (não quanto) |
 | F6 | ir comprar: com o mouse num item, busca esse item e abre no site de trade; sem item sob o mouse, abre a última busca de preço |
 | Shift+F3 | "estou usando este": aperte sobre o item equipado e o F3 (e a busca de upgrade) passam a comparar com ele, sem precisar importar de novo no Path of Building. É uma troca rápida, para testar sem abrir o PoB: vale até a build dos seus itens ser salva de novo. Apertar de novo no mesmo item desfaz (nos anéis, antes passa para o outro lado) |
