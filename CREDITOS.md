@@ -61,6 +61,15 @@ As figuras pertencem à Grinding Gear Games, não vão dentro do Open PoE e são
 
 No PoE 1 a arte da ascensão vem da folha de figuras do pacote oficial da árvore de passivas (https://github.com/grindinggear/skilltree-export), baixada pelo seu computador.
 
+## Árvore de passivas
+
+No PoE 1, os dados e os ícones vêm do pacote oficial da árvore (https://github.com/grindinggear/skilltree-export); no PoE 2, da instalação do Path of Building do próprio jogador.
+Os ícones pertencem à Grinding Gear Games e não vão dentro do Open PoE.
+
+## poe.ninja
+
+As cotações e as classes mais usadas por liga vêm do poe.ninja (https://poe.ninja), consultado pelo seu computador. O Open PoE não é afiliado ao poe.ninja.
+
 ## Exile-UI (desenhos dos mapas do PoE 1)
 
 Os desenhos das áreas do PoE 1 são do Exile-UI (https://github.com/Lailloken/Exile-UI), licença MIT, Copyright (c) 2022 Lailloken.

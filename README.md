@@ -10,12 +10,16 @@ Overlay gratuito para Path of Exile 1 e 2, em português e inglês, feito para q
 | Guia da campanha sobre o jogo, com os desenhos dos mapas | ✔ | ✔ |
 | Recompensas permanentes da campanha (o que falta pegar) | ✔ | |
 | Meu personagem: gemas da build com figura, seguir uma build por link | ✔ | ✔ |
-| Meu personagem: vida, resistências, o que melhorar e próximos pontos da árvore | ✔ | |
+| Meu personagem: árvore de passivas com ícones, zoom, busca e a ordem para pegar | ✔ | ✔ |
+| Meu personagem: vida, resistências e o que melhorar | ✔ | |
+| Classes em alta: as mais usadas em cada liga (dados do poe.ninja) | ✔* | ✔ |
 | Este item é melhor que o meu? (com o Path of Building) | ✔ | ✔ |
 | Valor do baú | ✔ | ✔ |
 | Filtros de Drops | ✔ | ✔ |
 | Buscas do jogo (regex) | ✔ | ✔ |
 | Simulador de craft | ✔ | ✔ |
+
+* No PoE 2 aparece quando o poe.ninja tiver números de uma liga oficial em andamento.
 
 **Dois idiomas:** o app inteiro fica em português ou em inglês, e nas buscas por nome você digita em qualquer um dos dois, com ou sem acento. Dá para copiar o nome de um guia em inglês e ver o item em português.
 
@@ -36,7 +40,7 @@ O jogo precisa estar em modo janela ou janela sem borda.
 | Ctrl+Alt+Home ou ícone na bandeja | janela principal, com um botão para cada função |
 | Ctrl+C sobre um item | preço (trade oficial, jogo em inglês ou português) |
 | Ctrl+C sobre uma moeda | cotação e valor da pilha (poe.ninja) |
-| janela principal › Meu personagem | as gemas e os equipamentos com figura; vida, resistências, dano e o maior golpe que você aguenta; o que melhorar primeiro (com busca no site oficial); gemas e suportes da build; próximos pontos da árvore, em ordem e desenhados; e "Seguir esta build" colando um link (pobb.in, maxroll, poe.ninja, poe2db, pastebin) ou o código do PoB |
+| janela principal › Meu personagem | as gemas e os equipamentos com figura; vida, resistências, dano e o maior golpe que você aguenta; o que melhorar primeiro (com busca no site oficial); gemas e suportes da build; a árvore de passivas como no jogo (arraste, aproxime, pare o mouse para ler, procure em português ou inglês) com os próximos pontos em ordem; e "Seguir esta build" colando um link (pobb.in, maxroll, poe.ninja, poe2db, pastebin) ou o código do PoB |
 | F3 | o item sob o mouse (ou o último Ctrl+C) é melhor ou pior para a sua build? (Path of Building 2) O aviso vem em cinco cores: vermelho, laranja, cinza, azul e verde, diz com qual item comparou e, para anéis e joias, mostra as outras opções. Sem Path of Building, marque na janela principal os tipos da sua habilidade (os mesmos que aparecem na gema, e quantos quiser): o F3 diz se o item aumenta o seu dano (não quanto) |
 | F6 | ir comprar: com o mouse num item, busca esse item e abre no site de trade; sem item sob o mouse, abre a última busca de preço |
 | Shift+F3 | "estou usando este": aperte sobre o item equipado e o F3 (e a busca de upgrade) passam a comparar com ele, sem precisar importar de novo no Path of Building. É uma troca rápida, para testar sem abrir o PoB: vale até a build dos seus itens ser salva de novo. Apertar de novo no mesmo item desfaz (nos anéis, antes passa para o outro lado) |
@@ -77,4 +81,4 @@ A liga é escolhida nas Configurações (ou na tela de economia). Em **Auto**, v
 
 ## Licença e créditos
 
-MIT (veja LICENSE; licenças de terceiros em CREDITOS.md). O motor e os dados do simulador de craft vêm do [Guia do Exilado](https://github.com/zahduk/guia-do-exilado). O `pob.lua` roda o [Path of Building 2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) sem janela, no mesmo modelo do HeadlessWrapper dele (MIT). Desenhos dos mapas e posições do baú derivados do [Exile-UI](https://github.com/Lailloken/Exile-UI) (MIT). Figuras e nomes dos itens pelo [RePoE](https://repoe-fork.github.io); as figuras são da Grinding Gear Games. Cotações do [poe.ninja](https://poe.ninja). Path of Exile é marca da Grinding Gear Games.
+MIT (veja LICENSE; licenças de terceiros em CREDITOS.md). O motor e os dados do simulador de craft vêm do [Guia do Exilado](https://github.com/zahduk/guia-do-exilado). O `pob.lua` roda o [Path of Building 2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) sem janela, no mesmo modelo do HeadlessWrapper dele (MIT). Desenhos dos mapas e posições do baú derivados do [Exile-UI](https://github.com/Lailloken/Exile-UI) (MIT). Figuras e nomes dos itens pelo [RePoE](https://repoe-fork.github.io); as figuras são da Grinding Gear Games. Cotações e classes por liga do [poe.ninja](https://poe.ninja). Árvore do PoE 1 do [pacote oficial](https://github.com/grindinggear/skilltree-export). Path of Exile é marca da Grinding Gear Games.
