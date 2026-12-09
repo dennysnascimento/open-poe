@@ -31,6 +31,8 @@ Overlay gratuito para Path of Exile 1 e 2, em português e inglês, feito para q
 
 Pegue o instalador na [versão mais recente](https://github.com/dennysnascimento/open-poe/releases/latest) (Windows). Depois de instalado, o app se atualiza sozinho. Como o instalador não é assinado, o Windows pode avisar que o editor é desconhecido: "Mais informações" › "Executar assim mesmo".
 
+Prefere não instalar? Baixe o **.zip portátil** (OpenPoE-portatil-X.zip) na mesma página, descompacte em qualquer pasta e abra "Open PoE.exe". Na versão portátil o app avisa quando há versão nova, mas você baixa o .zip novo (ela não se atualiza sozinha).
+
 ## Como usar
 
 O jogo precisa estar em modo janela ou janela sem borda.
