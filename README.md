@@ -80,6 +80,17 @@ Sugestões e problemas: abra uma [issue](https://github.com/dennysnascimento/ope
 
 A liga é escolhida nas Configurações (ou na tela de economia). Em **Auto**, vale a temporada atual informada pelo site oficial; se a liga escolhida acabar, o app volta sozinho para o automático.
 
+## Apoie o projeto
+
+O Open PoE é gratuito, não tem anúncios e é feito por uma pessoa no tempo livre. Se ele te ajuda, um Pix de qualquer valor ajuda a manter o app atualizado a cada patch. É totalmente opcional: tudo funciona igual sem ele.
+
+<p align="center"><img src="apoio-pix.png" alt="QR Code do Pix" width="220"></p>
+<p align="center"><sub>Escaneie com o app do seu banco ou use o Pix copia e cola:</sub></p>
+
+```
+00020126580014br.gov.bcb.pix013679d5cb76-de39-42ed-891e-96359b99f9065204000053039865802BR5917DENNYSHNASCIMENTO6009Sao Paulo610901227-20062230519daqr1381987755894066304D899
+```
+
 ## Licença e créditos
 
 MIT (veja LICENSE; licenças de terceiros em CREDITOS.md). O motor e os dados do simulador de craft vêm do [Guia do Exilado](https://github.com/zahduk/guia-do-exilado). O `pob.lua` roda o [Path of Building 2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) sem janela, no mesmo modelo do HeadlessWrapper dele (MIT). Desenhos dos mapas e posições do baú derivados do [Exile-UI](https://github.com/Lailloken/Exile-UI) (MIT). Figuras e nomes dos itens pelo [RePoE](https://repoe-fork.github.io); as figuras são da Grinding Gear Games. Cotações e classes por liga do [poe.ninja](https://poe.ninja). Árvore do PoE 1 do [pacote oficial](https://github.com/grindinggear/skilltree-export). Path of Exile é marca da Grinding Gear Games.
