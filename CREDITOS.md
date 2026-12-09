@@ -145,3 +145,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
+## Wiki (dados e nomes)
+
+`src/wiki/data-poe1.js` e `data-poe2.js` são gerados por `scripts/wiki.js` a partir dos dados do Path of Building (https://github.com/PathOfBuildingCommunity, MIT), do RePoE (https://github.com/repoe-fork) e dos nomes oficiais em português já usados pelo app (PoE2DB). Traduções de modificadores vêm do Guia do Exilado (MIT, texto acima). A arte dos itens pertence à Grinding Gear Games e é baixada do RePoE na hora de mostrar.
