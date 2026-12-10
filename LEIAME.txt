@@ -1,0 +1,38 @@
+OPEN POE - LEIA ANTES DE INSTALAR / READ BEFORE INSTALLING
+
+Este produto nao e afiliado nem endossado pela Grinding Gear Games.
+This product isn't affiliated with or endorsed by Grinding Gear Games in any way.
+
+O QUE E
+Overlay gratuito e de codigo aberto (MIT) para Path of Exile 1 e 2, feito pela comunidade.
+
+O QUE O APP FAZ (e como respeita as regras de overlay da GGG)
+- Le a tela ou a area de transferencia SOMENTE quando voce aperta uma tecla, e uma vez por tecla:
+  F3 (comparar item), F6 (valor do bau), F7 (preco), F8 (preco rapido). Nada e lido em segundo plano.
+- F3 e F7 apertam Ctrl+C uma vez no item sob o mouse, para ler o texto exato. A sua area de transferencia e devolvida.
+- F5 e F9 enviam um unico comando de chat (/hideout e /exit), um por tecla.
+- Le o arquivo de log do jogo (Client.txt) para saber em que area voce esta e mostrar a campanha.
+- Consulta precos no poe.ninja e na busca de comercio do site oficial. Essas consultas saem do seu computador.
+- Usa o Path of Building que voce ja tem instalado para calcular itens. Nada dele e copiado.
+
+O QUE O APP NAO FAZ
+- Nao le a memoria do jogo, nao injeta codigo, nao altera arquivos do jogo.
+- Nao automatiza cliques ou teclas para jogar, nao compra, nao vende, nao lista itens por voce.
+- Nao pede a sua senha nem usa o login da sua conta. Nao tem servidor: nada seu e enviado ao autor.
+- Os arquivos de diagnostico ficam so no seu computador (%APPDATA%\Open PoE).
+
+AVISOS
+- As regras da GGG podem mudar a qualquer momento, e a decisao sobre o que e permitido e deles. O uso e por sua conta e risco, sem garantia.
+- Se a GGG mudar as regras, atualize o app ou desligue o recurso afetado.
+- Artes e dados do jogo pertencem a Grinding Gear Games. Creditos de terceiros em CREDITOS.md.
+
+Duvidas ou problemas: https://github.com/dennysnascimento/open-poe
+
+--------------------------------------------------------------------
+
+WHAT IT DOES (short, English)
+- Reads the screen or clipboard only when you press a key, once per key press (F3, F6, F7, F8). Nothing runs in the background.
+- F3/F7 send one Ctrl+C on the hovered item; F5/F9 send one chat command (/hideout, /exit) per key.
+- Reads the game's Client.txt to know your area. Prices come from poe.ninja and the official trade search.
+- It does not read game memory, inject into the game, automate play, buy/sell for you, or use your account login. No server of ours: nothing is sent to the author.
+- GGG may change its rules at any time. Use at your own risk, without warranty.
