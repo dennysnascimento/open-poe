@@ -1,6 +1,6 @@
 # Open PoE
 
-Overlay gratuito para Path of Exile 1 e 2, em português e inglês, feito para quem está começando. Não afiliado à Grinding Gear Games.
+Overlay gratuito para Path of Exile 1 e 2, em português e inglês, feito para quem está começando. Não afiliado à Grinding Gear Games. This product isn't affiliated with or endorsed by Grinding Gear Games in any way.
 
 ## O que ele faz
 
@@ -42,14 +42,11 @@ Os atalhos de F3 a F9 só valem com o jogo (ou o próprio app) na frente: em out
 | Atalho | Ação |
 |---|---|
 | Ctrl+Alt+Home ou ícone na bandeja | janela principal, com um botão para cada função |
-| Ctrl+C sobre um item | preço (trade oficial, jogo em inglês ou português) |
-| Ctrl+C sobre uma moeda | cotação e valor da pilha (poe.ninja) |
 | janela principal › Meu personagem | as gemas e os equipamentos com figura; vida, resistências, dano e o maior golpe que você aguenta; o que melhorar primeiro (clique no item para ver os atributos como no jogo, marcar o que importa, ajustar mínimo e máximo e abrir a busca no site oficial); gemas e suportes da build; a árvore de passivas como no jogo (arraste, aproxime, pare o mouse para ler, procure em português ou inglês) com os próximos pontos em ordem; e "Seguir esta build" colando um link (pobb.in, maxroll, poe.ninja, poe2db, pastebin) ou o código do PoB. Dá para ajustar a build que você segue: trocar uma gema ou um suporte (a troca vai para uma cópia "(ajustada)"; a original não é mexida) e marcar os passivos que você já pegou, clicando no desenho da árvore ou em "Peguei" (o app guarda a marcação e o arquivo do PoB não é tocado) |
 | F3 | o item sob o mouse (ou o último Ctrl+C) o que muda na sua build se você trocar por ele? (Path of Building) Lista, uma estatística por linha, o que você ganha ▲ e perde ▼ (dano, vida efetiva, vida, escudo, mana, espírito, resistências...), com o mesmo cálculo do próprio Path of Building, Nos anéis, duas colunas: uma para cada anel, com o nome do que você usa ali. Sem veredito: os números falam por si. F3 sobre um item que você está vestindo anota que você o usa (o mesmo que o Shift+F3), para as próximas comparações. Sem Path of Building, marque na janela principal os tipos da sua habilidade (os mesmos que aparecem na gema, e quantos quiser): o F3 diz se o item aumenta o seu dano (não quanto) |
 | Shift+F3 | "estou usando este": aperte sobre o item equipado e o F3 (e a busca de upgrade) passam a comparar com ele, sem precisar importar de novo no Path of Building. É uma troca rápida, para testar sem abrir o PoB: vale até a build dos seus itens ser salva de novo. Apertar de novo no mesmo item desfaz (nos anéis, antes passa para o outro lado) |
-| F7 | painel de preço do item sob o mouse: modos (inclusive busca de upgrade), filtros e anúncios. Com o jogo na frente, o F3 e o F7 apertam Ctrl+C nele uma vez para ler o item exato (a sua área de transferência é devolvida). Se um item não for lido, o motivo fica em `%APPDATA%\Open PoE\leitura.log`, só no seu computador, sem o texto copiado ou lido da tela; o arquivo recomeça a cada abertura do app. Mostra a taxa em gold de cada anúncio, em vermelho quando passa do seu gold. Cada anúncio tem "Comprar no site", que abre a busca no seu navegador, onde está o botão de viajar para o esconderijo |
+| F7 | painel de preço do item sob o mouse: modos (inclusive busca de upgrade), filtros e anúncios. Com o jogo na frente, o F3 e o F7 apertam Ctrl+C nele uma vez para ler o item exato (a sua área de transferência é devolvida). Se um item não for lido, o motivo fica em `%APPDATA%\Open PoE\leitura.log`, só no seu computador, sem o texto copiado ou lido da tela; o arquivo recomeça a cada abertura do app. Mostra a taxa em gold de cada anúncio. Cada anúncio tem "Comprar no site", que abre a busca no seu navegador, onde está o botão de viajar para o esconderijo |
 | F8 | preço rápido, na barra, do item (ou da pilha de moedas) com a descrição aberta |
-| Configurações › Preço no mouse | liga/desliga o preço ao deixar o mouse parado sobre um item |
 
 | × na barra | fecha o aviso, ou esconde a barra (sair: ícone ao lado do relógio). A barra fica embaixo, no centro; arraste para mudar |
 | Preço das moedas (menu) | economia: cotações por categoria, com gráfico dos últimos 7 dias e variação em verde/vermelho (também é o que a janela principal mostra) |
@@ -58,7 +55,7 @@ Os atalhos de F3 a F9 só valem com o jogo (ou o próprio app) na frente: em out
 | Ctrl+Alt+PageUp | passo anterior |
 | Buscas (menu) | regex da busca do jogo: vendedor, mapas, tablets, relíquias e bases, com biblioteca e salvos |
 | — | a janela principal e as telas mostram a arte da sua classe e ascendência, lida do Path of Building instalado |
-| Configurações › Meu baú | valor do baú: é só trocar de aba que as especiais (moedas, runas, essências…) são reconhecidas sozinhas, com o preço de 1 e o da pilha em cada casa, e o total em Divine da aba e de todas (quantidades lidas da tela; com o mouse sobre o baú os valores somem para não cobrir a descrição); o jogo continua recebendo mouse e teclado. Na aba de pedras-guia, mostra o valor de entrada de cada nível que você tem, pelos anúncios do trade (consulta um nível por vez e guarda por uma hora). O painel fica no centro, embaixo |
+| Configurações › Meu baú | valor do baú: com o baú aberto, aperte F6: a aba aberta (moedas, fenda, abismo, expedição, delírio, ritual, fragmentos, essências) é lida uma vez, com o preço de 1 e o da pilha em cada casa, e o total em Divine da aba e de todas (quantidades lidas da tela só no F6; somem sozinhos depois de 30 s ou com o mouse sobre o baú; aperte F6 de novo para atualizar); o jogo continua recebendo mouse e teclado. O painel fica no centro, embaixo |
 | janela principal › Filtros de Drops | filtro para PoE 1 e 2 a partir do NeverSink (atualizado sozinho) ou do que você segue: perfis prontos, vários filtros na lista do jogo com o nome que você quiser, os 7 níveis do NeverSink, cores, tamanho, feixe, ícone no mapa e som (do jogo ou o seu `.mp3`/`.wav`), com cor própria por item; a busca acha o item em português ou inglês |
 | F4 | menu rápido das buscas favoritas: 1–9 ou clique já cola no campo de busca do jogo |
 | Simulador de Craft › Simular | no simulador de craft (PoE 1 e 2): escolha os atributos que quer e o material, e ele diz em quantos usos costuma sair e quanto separar para ter 90% de chance |
