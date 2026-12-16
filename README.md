@@ -49,7 +49,7 @@ Os atalhos de F3 a F9 só valem com o jogo (ou o próprio app) na frente: em out
 | F8 | preço médio, na barra, do item sob o mouse (lido com um Ctrl+C, como o F7; também para pilhas de moedas). "Ajustar atributos" abre o painel para marcar e desmarcar o que conta |
 
 | × na barra | fecha o aviso, ou esconde a barra (sair: ícone ao lado do relógio). A barra fica embaixo, no centro; arraste para mudar |
-| Preço das moedas (menu) | economia: cotações por categoria, com gráfico dos últimos 7 dias e variação em verde/vermelho (também é o que a janela principal mostra) |
+| Economia (menu) | cotações: cotações por categoria, com gráfico dos últimos 7 dias e variação em verde/vermelho (também é o que a janela principal mostra) |
 | Simulador de Craft (menu) | simulador de craft (orbes, essências, presságios, ossos) com as chances de cada modificador; Ctrl+C num item no jogo o traz para o simulador (ou Ctrl+V), para continuar o craft nele; "Somente o que possuo" usa o que o "Meu baú" contou no baú; o [Craft of Exile](https://beta.craftofexile.com/?game=poe2) abre pela janela principal |
 | Ctrl+Alt+PageDown | próximo passo |
 | Ctrl+Alt+PageUp | passo anterior |
